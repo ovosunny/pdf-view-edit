@@ -1,0 +1,8 @@
+.build/
+.swiftpm/
+/本地 PDF 编辑器.app/
+/backup/
+TestSamples/
+.DS_Store
+
+/output/
